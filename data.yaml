@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Gas-Cylinders']
+
+roboflow:
+  workspace: akash-bhansali-7taet
+  project: gas-cylinders-dd5gg
+  version: 2
+  license: Platform Dataset License 1.0
+  url: https://universe.roboflow.com/akash-bhansali-7taet/gas-cylinders-dd5gg/dataset/2
